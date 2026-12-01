@@ -61,14 +61,18 @@ Môn Sinh Học Phân Tử cho chuyên ngành Công Nghệ Sinh Học - Đại H
 - [Lecture Slide](https://github.com/luuloi/Molecular_Biology/blob/main/Lecture_08/[CNSH_K25]%20L8_Restriction%20Enzymes%2C%20CRISPR's%20Cas9%2C%20Southern%20Blot%2C%20and%20Northern%20Blot.pdf)
 
 # Part III: Translation
-## [**10.0 rRNA, tRNA, Peptide and Protein [Đan] - 08/03/2026; Room 202 H2**](Lecture_10/)
+## [**10.0 rRNA, tRNA, Peptide and Protein [Đan] - 21/10/2026**]
+- [PDF](Lecture_10/rRNA_tRNA_Peptide_%26_Protein.pdf)
+## [**10.1 Translation [Đan] - 27,28/10/2026**]
+- [PDF](Lecture_10/Dieu_hoa_sau_dich_ma.pdf)
+## [**10.2 Western Blot [Đan] - 29/10/2026**]
 - [PDF](https://github.com/luuloi/Molecular_Biology/blob/main/Lecture_10/Western_Blotting_Presenting.pdf)
-## [**10.1 Translation [Đan] - 08/03/2026; Room 202 H2**](Lecture_10/)
-- [PDF](https://github.com/luuloi/Molecular_Biology/blob/main/Lecture_10/Western_Blotting_Presenting.pdf)
-## [**10.2 Western Blot [Đan] - 08/03/2026; Room 202 H2**](Lecture_10/)
-- [PDF](https://github.com/luuloi/Molecular_Biology/blob/main/Lecture_10/Western_Blotting_Presenting.pdf)
-## [**10.3 ELISA [Đan] - 08/03/2026; Room 202 H2**](Lecture_10/)
-- [PDF]()
+- [Youtube](https://www.youtube.com/watch?v=H4EVJScv4Kk)
+## [**10.3 ELISA [Đan] - 29/10/2026**]
+- [Youtube](https://youtu.be/21bCkmy7K7s?si=QjZEtL0eMJ5MYRRx)
+## [**10.4 Sanger Sequencing [Đan] - 29/10/2026**]
+- [PDF](Lecture_10/Sanger_sequencing.pdf)
+- [Youtube](https://youtu.be/X9566yI2cBo?si=vzMVEoMP-wh1b8WY)
 
 
 # Reference
